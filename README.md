@@ -1,4 +1,6 @@
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/header-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/header-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
   <img src="./assets/header-light.svg" width="100%" alt="Muhammad Jamshaid, Full Stack Developer. Chakwal, Pakistan.">
 </picture>
@@ -24,9 +26,18 @@ The source code for these products is private.
 
 I also build websites, such as [FlyRoute Visa Consultants](https://flyroutevisaconsultant.vercel.app) and the [Saughat e Pakistan](https://sughat-e-pakistan-ecommerce.vercel.app) online store.
 
+## What I focus on
+
+- **Access control:** each customer sees only their own data, enforced in the database as well as the interface
+- **Reliable changes:** fixes ship with tests, so the same bug doesn't come back
+- **Integrations:** WhatsApp, Meta, Zoho and other third-party APIs connected to the product
+- **Everyday usability:** fast screens that work on phones, in dark mode and in right-to-left languages
+
 ## How I build
 
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/stack-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/stack-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
   <img src="./assets/stack-light.svg" width="100%" alt="Interface: Next.js, React, TypeScript, Tailwind CSS. API: GraphQL, Hasura, Node.js, Express. Data: PostgreSQL, MongoDB, permissions, migrations. Integrations: WhatsApp, Zoho, Cloudinary, Socket.IO.">
 </picture>
@@ -36,8 +47,8 @@ Also in regular use: Apollo Client, Nhost, shadcn/ui, Material UI, Redux Toolkit
 ## Open code
 
 - **[QuickChat](https://github.com/jimmiiDev/QuickChat-ChatApp)**: real-time chat with online status, unread counts and image sharing. React, Express, MongoDB, Socket.IO. [Live site](https://quick-chat-chat-app.vercel.app)
+- **[youtube-clone](https://github.com/jimmiiDev/youtube-clone)**: video platform backend with file uploads, single-use refresh tokens and API tests. Video endpoints are next. Express, MongoDB, JWT
 - **[nhostStarter](https://github.com/jimmiiDev/nhostStarter)**: Next.js starter with Nhost magic-link login, protected routes and Apollo Client
-- **[youtube-clone](https://github.com/jimmiiDev/youtube-clone)**: Express and MongoDB backend for a video platform, in progress
 
 ## Education
 
